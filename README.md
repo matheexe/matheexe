@@ -30,6 +30,4 @@
 
 <br clear="both">
 
-<img src="https://raw.githubusercontent.com/matheexe/matheexe/output/snake.svg" alt="Snake animation" />
-
 ###
